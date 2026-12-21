@@ -2,7 +2,7 @@
 
 Aplikasi web untuk memindai foto dokumen: dokumen dideteksi, diluruskan, lalu kualitasnya ditingkatkan sehingga hasilnya mirip hasil scanner. Dibuat sebagai Final Project Computer Vision, topik **P01 – Automatic Document Scanner**.
 
-**Demo online:** [ISI LINK .streamlit.app SETELAH DEPLOY]
+**Demo online:**(https://document-scanner-comvis.streamlit.app/)
 
 ## Fitur
 
